@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "source": "poe.ninja",
+ "at": 1798308463518,
+ "leagues": [
+  {
+   "league": "Covens",
+   "file": "poe1/Covens.json",
+   "at": 1798308463518,
+   "lines": 2164
+  },
+  {
+   "league": "Hardcore Covens",
+   "file": "poe1/Hardcore_20Covens.json",
+   "at": 1798308463518,
+   "lines": 986
+  },
+  {
+   "league": "Standard",
+   "file": "poe1/Standard.json",
+   "at": 1798308463518,
+   "lines": 2291
+  },
+  {
+   "league": "Hardcore",
+   "file": "poe1/Hardcore.json",
+   "at": 1798308463518,
+   "lines": 217
+  }
+ ]
+}
